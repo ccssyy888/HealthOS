@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# The demo under demo/ is synthetic and versioned.
+# Local records and originals belong to the user's workspace.
+/PROFILE.md
+/CURRENT_STATE.md
+/journal/
+/data/*.jsonl
+/data/health_notes.md
+/inbox/
+/sources/
+/rehab/
+/backups/
+/.hallmark/

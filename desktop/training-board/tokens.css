@@ -1,0 +1,86 @@
+:root {
+  color-scheme: light dark;
+  --font-body: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  --font-display: var(--font-body);
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-md: 14px;
+  --text-lg: 18px;
+  --text-date: 21px;
+  --text-days: 96px;
+  --text-days-multi: 72px;
+  --text-days-long: 48px;
+  --text-days-compact: 64px;
+  --text-days-multi-compact: 50px;
+  --text-days-long-compact: 36px;
+  --text-calendar-compact: 11px;
+  --weight-display: 300;
+  --weight-body: 400;
+  --weight-label: 600;
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --radius-card: 24px;
+  --radius-tag: 5px;
+  --radius-pill: 999px;
+  --widget-width: 380px;
+  --widget-edge: 24px;
+  --widget-left: 214px;
+  --widget-top: 24px;
+  --glass-blur: 28px;
+  --glass-saturation: 1.2;
+  --color-paper: rgba(242, 246, 249, .82);
+  --color-paper-solid: #f2f6f9;
+  --color-ink: #182d3c;
+  --color-ink-2: #33485a;
+  --color-rule: rgba(24, 45, 60, .16);
+  --color-shadow: rgba(14, 31, 46, .2);
+  --color-neutral: #f7f9fb;
+  --color-neutral-ink: #263b52;
+  --color-accent: #0057b8;
+  --color-accent-ink: #ffffff;
+  --color-focus: #0057b8;
+  --color-chest: #bc4100;
+  --color-back: #0057b8;
+  --color-legs: #7434b6;
+  --color-shoulders: #6f3a9b;
+  --color-arms: #075c66;
+  --color-core: #205f3c;
+  --color-glutes: #8c2f6e;
+  --color-neck: #5b3d8a;
+  --color-cardio: #04734f;
+  --color-other: #33485a;
+  --color-selection: #d3e5f6;
+  --color-selection-ink: #182d3c;
+  --color-today: #182d3c;
+  --color-today-ink: #f2f6f9;
+  --shadow-card: 0 12px 28px -12px var(--color-shadow);
+}
+[data-mode="dark"] {
+  --color-paper: rgba(19, 30, 41, .9);
+  --color-paper-solid: #131e29;
+  --color-ink: #f1f5f8;
+  --color-ink-2: #bdcad5;
+  --color-rule: rgba(209, 223, 233, .2);
+  --color-other: #33485a;
+  --color-today: #f1f5f8;
+  --color-today-ink: #182d3c;
+  --shadow-card: none;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-mode]) {
+    --color-paper: rgba(19, 30, 41, .9);
+    --color-paper-solid: #131e29;
+    --color-ink: #f1f5f8;
+    --color-ink-2: #bdcad5;
+    --color-rule: rgba(209, 223, 233, .2);
+    --color-other: #33485a;
+    --color-today: #f1f5f8;
+    --color-today-ink: #182d3c;
+    --shadow-card: none;
+  }
+}
